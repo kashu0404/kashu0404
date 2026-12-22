@@ -17,11 +17,11 @@
 
 ## 🪐 hi! i'm kashmala!
 
-- 💾 **Data Engineer** at the Ontario Government, building pipelines with Databricks, dbt and SQL
-- 🔭 **Undergraduate Researcher** at TMU's VRiend Lab, working on VR for inclusive learning and space career outreach
-- 🧭 **Co-op Peer Advisor** helping CS students land their co-ops
-- 📓 **Notion Campus Leader** and content creator
-- 🎓 Graduating in 2027, curious about AI/ML and product
+- **Data Engineer** at the Ontario Government, building pipelines with Databricks, dbt and SQL
+- **Undergraduate Researcher** at TMU's VRiend Lab, working on VR for inclusive learning and space career outreach
+- **Co-op Peer Advisor** helping CS students land their co-ops
+- **Notion Campus Leader** and content creator
+- Graduating in 2027, curious about AI/ML and product
 
 ## 📚 from the shelf
 
