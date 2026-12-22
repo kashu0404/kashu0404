@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://kashmalafareed.dev">
-    <img src="https://kashmalafareed.dev/og-image.png" alt="Kashmala's Library" width="100%" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&weight=600&size=44&duration=2000&pause=100000&color=F2B544&center=true&vCenter=true&repeat=false&width=600&height=70&lines=Kashmala+Fareed" alt="Kashmala Fareed" />
 </p>
 
 <p align="center">
@@ -9,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://kashmalafareed.dev"><img src="https://img.shields.io/badge/Website-kashmalafareed.dev-F2B544?style=for-the-badge&labelColor=0B1026" /></a>
-  <a href="https://www.linkedin.com/in/kashmala-fareed2900"><img src="https://img.shields.io/badge/LinkedIn-Connect-7FD6FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1026" /></a>
-  <a href="https://kashmalafareed.dev/Kashmala_Fareed.pdf"><img src="https://img.shields.io/badge/Resume-View-B9A2FF?style=for-the-badge&labelColor=0B1026" /></a>
-  <a href="mailto:kashmalaa.fareed@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-F0A6B1?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1026" /></a>
+  <a href="https://kashmalafareed.dev">website</a> &nbsp;✦&nbsp;
+  <a href="https://www.linkedin.com/in/kashmala-fareed2900">linkedin</a> &nbsp;✦&nbsp;
+  <a href="https://kashmalafareed.dev/Kashmala_Fareed.pdf">resume</a> &nbsp;✦&nbsp;
+  <a href="mailto:kashmalaa.fareed@gmail.com">email</a>
 </p>
 
 ## 🪐 hi! i'm kashmala!
