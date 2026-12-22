@@ -15,7 +15,7 @@
 
 ## 🪐 hi! i'm kashmala!
 
-- **Data Engineer** at the Ontario Government, building pipelines with Databricks, dbt and SQL
+- **Data Engineer** at the Ontario Government, building pipelines with Databricks, dbt (Data build tool) and SQL
 - **Undergraduate Researcher** at TMU's VRiend Lab, working on VR for inclusive learning and space career outreach
 - **Co-op Peer Advisor** helping CS students land their co-ops
 - **Notion Campus Leader** and content creator
@@ -34,9 +34,3 @@
 ## 🛠️ tools
 
 <p>Python ✦ SQL ✦ Databricks ✦ dbt ✦ Power BI ✦ React ✦ TypeScript ✦ Flask ✦ Git ✦ Notion</p>
-
-## 🌙 streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kashu0404&theme=midnight-purple&hide_border=true&background=0B1026&ring=7FD6FF&fire=F2B544&currStreakLabel=7FD6FF" alt="GitHub streak" />
-</p>
