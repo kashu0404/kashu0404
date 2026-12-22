@@ -33,18 +33,7 @@
 
 ## 🛠️ tools
 
-<p>
-  <img src="https://img.shields.io/badge/Python-0B1026?style=for-the-badge&logo=python&logoColor=7FD6FF" />
-  <img src="https://img.shields.io/badge/SQL-0B1026?style=for-the-badge&logo=mysql&logoColor=7FD6FF" />
-  <img src="https://img.shields.io/badge/Databricks-0B1026?style=for-the-badge&logo=databricks&logoColor=FF3621" />
-  <img src="https://img.shields.io/badge/dbt-0B1026?style=for-the-badge&logo=dbt&logoColor=FF694B" />
-  <img src="https://img.shields.io/badge/Power_BI-0B1026?style=for-the-badge&logo=powerbi&logoColor=F2C811" />
-  <img src="https://img.shields.io/badge/React-0B1026?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-0B1026?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-  <img src="https://img.shields.io/badge/Flask-0B1026?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-0B1026?style=for-the-badge&logo=git&logoColor=F05032" />
-  <img src="https://img.shields.io/badge/Notion-0B1026?style=for-the-badge&logo=notion&logoColor=white" />
-</p>
+<p>Python ✦ SQL ✦ Databricks ✦ dbt ✦ Power BI ✦ React ✦ TypeScript ✦ Flask ✦ Git ✦ Notion</p>
 
 ## 🌙 streak
 
