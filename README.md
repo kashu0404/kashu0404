@@ -33,4 +33,4 @@
 
 ## 🛠️ tools
 
-<p>Python ✦ SQL ✦ Databricks ✦ dbt ✦ Power BI ✦ React ✦ TypeScript ✦ Flask ✦ Git ✦ Notion</p>
+<p>Python ✦ SQL ✦ Databricks ✦ dbt (data build tool) ✦ Power BI ✦ React ✦ TypeScript ✦ Flask ✦ Git ✦ Notion</p>
