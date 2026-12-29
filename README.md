@@ -25,6 +25,8 @@
 
 | project | what it is | built with |
 |---|---|---|
+| [**tailcopy**](https://github.com/kashu0404/Tailcopy) 🚧 | copies changes from a Postgres database to a DuckDB analytics copy as they happen | Java, Kafka, Debezium, DuckDB |
+| [**rowtrace**](https://github.com/kashu0404/Rowtrace) | turns a folder of SQL files into flow charts that show what each step does to the rows | Python, SQLGlot, DuckDB, React |
 | [**neutral ground**](https://github.com/rhamood/neutralGround) | an AI tool that strips bias and emotional language out of news articles | React, TypeScript, Flask |
 | [**t&lc**](https://github.com/kashu0404/T-LC-) 🏆 | a shopping site that rates clothes on how sustainable they are | Python, Firebase, HTML/CSS |
 | [**online shoppers**](https://github.com/kashu0404/Data-Mining---Online-Shoppers-Purchasing-) | data mining on online shoppers' purchasing data | Python, pandas, scikit-learn |
@@ -33,4 +35,4 @@
 
 ## 🛠️ tools
 
-<p>Python ✦ SQL ✦ Databricks ✦ dbt (data build tool) ✦ Power BI ✦ React ✦ TypeScript ✦ Flask ✦ Git ✦ Notion</p>
+<p>Python ✦ SQL ✦ Java ✦ Databricks ✦ dbt (data build tool) ✦ DuckDB ✦ Kafka ✦ Power BI ✦ React ✦ TypeScript ✦ Flask ✦ Git ✦ Notion</p>
